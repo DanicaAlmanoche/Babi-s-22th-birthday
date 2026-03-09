@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00c6ff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.container{
+    background: rgba(255,255,255,0.9);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#0077ff;
+    font-size:48px;
+}
+
+/* Photo styling */
+
+.photo{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+    border:4px solid #0077ff;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Cake styling */
+
+.cake{
+    margin:30px auto;
+    width:320px;
+    position:relative;
+}
+
+/* Candles */
+
+.candles{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.candle{
+    width:10px;
+    height:35px;
+    background:#0077ff;
+    position:relative;
+    border-radius:3px;
+}
+
+.flame{
+    width:10px;
+    height:15px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:-15px;
+    left:0;
+    animation:flicker 0.4s infinite alternate;
+}
+
+@keyframes flicker{
+    from{transform:scale(1);}
+    to{transform:scale(1.2);}
+}
+
+/* Cake layers */
+
+.layer{
+    margin:auto;
+    background:#0077ff;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    margin-top:5px;
+    font-weight:bold;
+}
+
+.layer1{ width:160px;}
+.layer2{ width:210px;}
+.layer3{ width:260px;}
+
+p{
+    margin-top:20px;
+    font-size:20px;
+    color:#333;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Birthday my babi 🎉</h1>
+
+<!-- PHOTO -->
+<img src="photo.jpg" class="photo" alt="Birthday Photo">
+
+<div class="cake">
+
+<div class="candles">
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+</div>
+
+<div class="layer layer1">I LOVE YOU</div>
+<div class="layer layer2">I MISS YOU</div>
+<div class="layer layer3">HAPPY BIRTHDAY BABIIIIIII</div>
+
+</div>
+
+<p>
+I hope life will finally be kind to you.  
+Know that as long as I am alive, you will always have someone  
+who believes in you, even in silence.
+</p>
+
+</div>
+
+<audio id="song" loop>
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener("click", function(){
+    document.getElementById("song").play();
+},{ once:true });
+</script>
+
+</body>
+</html>
